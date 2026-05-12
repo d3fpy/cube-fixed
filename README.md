@@ -1,7 +1,5 @@
 # Animated Cube
 
-
-
 ## Installation
 
 
